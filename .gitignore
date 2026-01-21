@@ -1,0 +1,18 @@
+
+# Ignorar carpetas completas PARCIAL Y FINAL
+parcial/
+final/
+
+
+# Ignorar archivos OPAMP MYRIO
+opamp_myrio - autosave 24-02-26 18_00.TSC
+opamp_myrio.TSC
+
+
+# A2 CONTROL RST MOTOR DC:
+
+# Ignorar carpeta completa de backups
+A2_control_RST_motorDC/backup_files/
+
+# Ignorar archivo específico
+A2_control_RST_motorDC/VIDEO.txt
